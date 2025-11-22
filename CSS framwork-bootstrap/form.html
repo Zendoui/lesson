@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Car</title>
+
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+  </head>
+  <body>
+    <!-- navbar -->
+
+    <nav class="navbar navbar-expand-sm bg-white sticky-top">
+      <div class="container-fluid">
+        <!-- logo image -->
+
+        <a class="navbar-brand" href="#">
+          <img
+            src="https://i.pinimg.com/1200x/b1/35/69/b135693ec2992f6112254433121ef311.jpg"
+            alt=""
+            class="img-fluid"
+            width="70px"
+            height="70px"
+          />
+        </a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="#">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">About Us</a>
+            </li>
+            <li class="nav-item dropdown">
+              <a
+                class="nav-link dropdown-toggle"
+                href="#"
+                role="button"
+                data-bs-toggle="dropdown"
+                aria-expanded="false"
+              >
+                products
+              </a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="./GradeA.html">Grade A</a></li>
+                <li><a class="dropdown-item" href="#">Grade B</a></li>
+              </ul>
+            </li>
+          </ul>
+          <form class="d-flex" role="search">
+            <input
+              class="form-control me-2"
+              type="search"
+              placeholder="Search"
+              aria-label="Search"
+            />
+            <button class="btn btn-outline-success" type="submit">
+              Search
+            </button>
+          </form>
+        </div>
+      </div>
+    </nav>
+
+    <main>
+      <!-- courasel -->
+
+      <section>
+        <!-- image -->
+
+        <div
+          id="carouselExampleFade"
+          class="carousel slide carousel-fade absolute"
+        >
+          <div class="carousel-inner" style="height: 633px">
+            <div class="carousel-item active">
+              <img
+                src="https://i.pinimg.com/736x/fe/27/a5/fe27a5d1efc84da6d3b0bcb9b2018faa.jpg"
+                class="d-block w-100"
+                alt="courasel1"
+                class="img-fluid img-thumnail object-fit-cover"
+              />
+            </div>
+            <div class="carousel-item">
+              <img
+                src="https://i.pinimg.com/1200x/0a/b8/94/0ab894dcf4536a540767545782a7a74c.jpg"
+                class="d-block w-100"
+                alt="carousel2"
+                class="img-fluid img-thumnail object-fit-cover"
+              />
+            </div>
+            <div class="carousel-item">
+              <img
+                src="https://i.pinimg.com/736x/c0/69/90/c069907d42e37769e85914ea1d1c42d6.jpg"
+                class="d-block w-100"
+                alt="carousel3"
+                class="img-fluid img-thumnail object-fit-cover"
+              />
+            </div>
+          </div>
+
+          <button
+            class="carousel-control-prev"
+            type="button"
+            data-bs-target="#carouselExampleFade"
+            data-bs-slide="prev"
+          >
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+          </button>
+          <button
+            class="carousel-control-next"
+            type="button"
+            data-bs-target="#carouselExampleFade"
+            data-bs-slide="next"
+          >
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- popular car -->
+
+      <section class="container mt-4" data-aos="zoom-in" data-aos-duration="2000s"
+>
+        
+        <center>
+          <a class="h2 link-offset-2 link-offset-3-hover link-underline link-underline-opacity-0 link-underline-opacity-75-hover link-black" 
+          href="#">Popular Car</a>
+        </center>
+        <div class="row container mt-4">
+          <div class="col">
+
+            <!-- card -->
+
+            <div class="card border-0" style="width: 18rem left" >
+
+              <img src="https://i.pinimg.com/1200x/ee/66/a6/ee66a6799c1b6cf9d3aecc50d3827e1d.jpg"
+               class="card-img-top" alt="car1"/>
+              <div class="card-body">
+                <h5 class="card-title text-center">Model X</h5>
+                <p class="card-text">
+                  
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="col">
+
+            <!-- card -->
+
+            <div class="card border-0" style="width: 18rem center" >
+              <img src="https://i.pinimg.com/1200x/fa/42/35/fa4235316e82a61c1e5f1b040f637135.jpg" 
+              class="card-img-top" alt="car2" />
+              <div class="card-body">
+                <h5 class="card-title text-center">Model Y</h5>
+                <p class="card-text">
+                  
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="col">
+
+            <!-- card -->
+
+            <div class="card border-0" style="width: 18rem right">
+              <img src="https://i.pinimg.com/1200x/39/90/44/3990449f9f54dbad127d7d44ce92a52a.jpg" 
+              class="card-img-top" alt="..." />
+              <div class="card-body">
+                <h5 class="card-title text-center">Model Z</h5>
+                <p class="card-text">
+                  
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- left and right content -->
+
+      <section class="container mt-4">
+
+        <!-- left somrab dak rub -->
+
+        <img src="https://t4.ftcdn.net/jpg/15/29/97/09/360_F_1529970921_eiiEEAc666VYaXQsZ4uiQOq3EWO0Iwct.jpg"
+        alt="left-image" width="350px" height="200px" 
+        style="float: left; margin-right: 10px; margin-top:0;">
+
+        <!-- sare ahsor more khang sdam hz dak caption -->
+
+        <span style="display: flex; flex-direction: column; align-items: center; justify-content: center; ">
+          <h2>Premium Comes Standard</h2></span>
+        <p>Premium and sporty, Model 3 Standard gets up to 321 miles of EPA estimated range with an efficient, aerodynamic body design and a smaller battery pack. An all-glass roof offers panoramic views from every seat.</p>
+
+        <!-- right tver doch khang ler kron tah do rub
+
+        <img src="https://t4.ftcdn.net/jpg/15/29/97/09/360_F_1529970921_eiiEEAc666VYaXQsZ4uiQOq3EWO0Iwct.jpg"
+        alt="left-image" width="350px" height="200px" 
+        style="float: right; margin-right: 10px; margin-top:0;">
+
+        sare ahsor more khang sdam dpch ah ler tea do rub more sdam vinh
+
+        <span style="display: flex; flex-direction: column; align-items: center; justify-content: center; ">
+          <h2>Premium Comes Standard</h2></span>
+        <p>Premium and sporty, Model 3 Standard gets up to 321 miles of EPA estimated range with an efficient, aerodynamic body design and a smaller battery pack. An all-glass roof offers panoramic views from every seat.</p> -->
+
+      </section>
+
+      <!-- footer -->
+
+      
+    </main>
+  </body>
+  <footer style="margin-top: 150px;">
+  <div class="card">
+    <div class="card-header text-center bg-dark text-white" style="font-size: 24px;">
+  Contact Us
+  <div class="card-body text-center">
+  <p>Have questions or feedback? Reach out and we'll get back to you!</p>
+  <p>Email: Khengsokheng000@gmail.com</a></p>
+  <p>Phone: +855 93 735 706</p>
+</div>
+</div>
+    <div class="card-body">
+        <blockquote class="blockquote">
+          <p>Driven by quality. Powered by trust.</p>
+        </blockquote>
+        <div style="font-size: 18px; margin-top: 10px;">
+    — Inspired by youtube</div>
+    </div>
+      <div style="font-size: 14px; margin-top: 15px;">
+    &copy; All rights reserved. Inspired by youtube.
+  </div>
+  </div>
+</footer>
+<script>
+   AOS.init();
+</script>
+</html>

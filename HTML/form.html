@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>form</title>
+</head>
+<body>
+    <!-- form -->
+    <form 
+    action="a.html"
+    method="post"
+    target="_blank"
+    enctype="text/plain"><br>
+
+        <!-- form body -->
+
+        <label for="FirstName">FirstName</label>
+        <input type="text" id="FirstName"
+        name="FirstName" 
+        placeholder="Sak"
+        required><br>
+
+        <!-- email -->
+
+        <label for="Email">Email</label>
+        <input type="Email" id="Email"
+        name="Email"
+        placeholder="aoihioh@gmail.com"
+        required><br>
+
+        <!-- pw -->
+
+        <label for="password">password</label>
+        <input type="password" id="password"
+        name="password" placeholder="omgblahblah"
+        required pattern="/^(?=.*?[A-Z])(?=.*?[a-z])(?=.*?[0-9])(?=.*?[#?!@$%^&*-]).{8,}$/"><br>
+
+        <!-- date -->
+
+        <label for="dob">Date of birth</label>
+        <input type="date" name="dob" id="dob"><br>
+
+        <!-- date time -->
+
+        <label for="dob">date of birth(datatime-local)</label>
+        <input type="datetime-local" name="dob" id="dob"><br>
+
+        <!-- checkbox -->
+
+        <label for="currentposition">position</label><br>
+
+        <input type="checkbox" value="student" id="student">
+        <label for="student">student</label><br>
+        <input type="checkbox" value="employee" id="employee">
+        <label for="employee">employee</label><br>
+
+        <!-- checkbox with fieldset -->
+
+        <fieldset>
+            <legend>Choose your position</legend>
+            <input type="checkbox" value="student" id="student">
+            <label for="student">student</label>
+            <input type="checkbox" value="employee"id="employee">
+            <label for="employee">employee</label>
+            
+        </fieldset><br>
+
+        <!-- file -->
+        <label for="profile">profile</label>
+        <input type="file" id="profile" name="profile"
+        accept="image/png, image/jpeg, image/jpg"><br>
+
+        <!-- number -->
+        
+        <label for="number">number</label>
+        <input type="number" id="number" name="number">
+
+        <!-- telephone -->
+        <br>
+        <label for="telephone">telephone</label>
+        <input type="tel" name="telephone" id="telephone" 
+        value="010456789"><br>
+
+        <!-- color -->
+        
+        <label for="color">color</label>
+        <input type="color" value="color" id="color" 
+        name="color"><br>
+
+        <!-- range -->
+        <label for="range">range</label>
+        <input type="range" name="range" id="range"
+        min="0" max="100" step="90"
+        value="90"><br>
+
+        <!-- radio -->
+        
+        <label for="gender">Gender</label><br>
+        <label for="female">female</label>
+        <input type="radio" id="female" value="gender"
+        name="gender">
+        <label for="Male">Male</label>
+        <input type="radio" id="Male" value="gender" name="gender">
+
+        <!-- search -->
+         <br>
+        <select name="browser" id="browser">
+           <option value="Google chrome">Google Chrome</option>
+           <option value="Microsoft Edge">Microsoft Edge</option>
+           <option value="Opera">Opera</option>
+        </select>
+
+        <!-- dropdown add option(include input) -->
+         <br>
+        <label for="browser">choose your browser</label>
+        <input type="favorite-browser" id="favorite-browser" name="favorite-browser">
+        <datalist id="favorite-browser">
+           <option value="Google chrome">Google Chrome</option>
+           <option value="Microsoft Edge">Microsoft Edge</option>
+           <option value="Opera">Opera</option>
+        </datalist>
+
+        <!-- hidden -->
+         <br>
+        <label for="hidden">hidden:</label>
+        <input type="hidden" id="hidden" name="hidden"
+        value="secret-password">
+
+        <!-- reset -->
+        
+        <input type="reset" value="reset"><br>
+
+        <!-- url -->
+
+        <label for="url">Enter an https//URL:</label>
+        <input type="url" name="url" id="url" placeholder="https://example.com"
+        pattern="https://.*" size="30" required><br>
+
+        <!-- week -->
+
+        <input type="week" name="week" id="week">
+
+        <!-- month -->
+
+        <input type="month" name="month" id="month">
+
+        <!-- time -->
+
+        <input type="time" name="time" id="time">
+
+        <!-- image -->
+         
+        <input type="image" 
+        src="https://i.pinimg.com/736x/f0/4e/22/f04e2204212505f937bcc396f98d989b.jpg" 
+        alt="Love" width="250" height="250"><br>
+
+        <!-- button -->
+
+        <input type="button" value="button submissoin" id="button" name="button">
+    
+        <input type="submit" value="Submit Info">
+
+    </form>
+
+    <!-- popover -->
+
+    <input type="button" id="popover" 
+    popovertarget="display-gallery" value="popover">
+    <div id="display-gallery" popover="manual" >
+    <img src="https://i.pinimg.com/736x/04/c0/b0/04c0b099e8efdb29401320b81dd5bac5.jpg" alt="crazy doggo"
+    width="300" height="300">
+    </div>
+    <br>
+    
+     
+</body>
+</html>

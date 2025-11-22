@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        td>img{
+            width: 200px;
+            height: 200px;
+        }
+        table{
+            border-collapse: collapse;
+            width: 750px;
+            overflow: hidden;
+            margin: auto;
+            text-align: center;
+        }
+        thead{
+            background-color: antiquewhite;
+            height: 50px;
+        }
+        tbody>tr:nth-child(even){
+            background-color: rgb(236, 125, 143);
+        }
+        tbody>tr:nth-child(odd){
+            background-color: rgb(219, 39, 39);
+        }
+    </style>
+</head>
+<body>
+    <table border="1">
+        <thead>
+            <tr>
+                <th>name</th>
+                <th>image</th>
+                <th>color</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>banana</td>
+                <td><img src="https://i.pinimg.com/1200x/a3/37/0b/a3370bfbc03bc8de595f417f08f7fa5e.jpg" alt="banana"></td>
+                <td>Yellow</td>
+        
+            </tr>
+            <tr>
+                <td>Green apple</td>
+                <td><img src="https://i.pinimg.com/736x/d8/05/5f/d8055f0a0148a3f452ff4869bfb9615b.jpg" alt="green apple"></td>
+                <td>Green</td>
+            </tr>
+            <tr>
+                <td>Coconut</td>
+                <td><img src="https://i.pinimg.com/1200x/27/6d/d4/276dd49787cf64a61a64d808ee76d974.jpg" alt="egg"></td>
+                <td>Brown</td>
+            </tr>
+            <tr>
+                <td>watermelon</td>
+                <td><img src="https://i.pinimg.com/736x/3f/36/36/3f3636aae373554f04ec6092a87b136e.jpg" alt="egg"></td>
+                <td>Green</td>
+            </tr>
+            <tr>
+                <td>Strawberries</td>
+                <td><img src="https://i.pinimg.com/1200x/cd/64/bd/cd64bdbe595c0f60e76fc8c2e4d51990.jpg" alt="egg"></td>
+                <td>Red</td>
+            </tr>
+            <tr>
+                <td>Blueberry</td>
+                <td><img src="https://i.pinimg.com/736x/e7/74/30/e774300d916fb1cdb5900ecd2ea57867.jpg" alt="egg"></td>
+                <td>Blue</td>
+            </tr>
+            <tr>
+                <td>Orange</td>
+                <td><img src="https://i.pinimg.com/736x/7a/aa/a5/7aaaa545e00e8a434850e80b8910dd94.jpg" alt="egg"></td>
+                <td>Orange</td>
+            </tr>
+        </tbody>
+    </table>
+</body>
+</html>

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>REGISTRATION FORM</title>
+</head>
+<body>
+
+    <div style="text-align: center;">
+        <img src="istad.png" alt="" width="1000" height="150">
+    </div>
+
+
+    <h1 align=" center ">REGISTRATION FORM</h1>
+    <p align=" center ">Intitute of Science and Technology Advanced Development</p>
+
+    <div>
+        <p>August 19<sup>th</sup>,2022<br></p>
+
+        <p>ISTAD's location:<br></p>
+
+        <p>#24, ST. 562, Sangkat Boeung kak I, Khan Toul Kork,Phnom Penh<br></p>
+
+        <p><a href="">Tel:093 990 910 / 095 990 910</a><br></p>
+
+        <p>Email: infor.istad@gmail.com<br></p>
+
+        <p>Facebook: www.fb.com/istad.co<br></p>
+    </div>
+            <div style="text-align: right;">        <img src="me.jpg" alt="" width="200" height="250"></div>
+
+    <fieldset>
+        <legend style="text-align: center;">Personal Information</legend>
+
+        <label for="ID">National ID:</label><br>
+        <input type="ID" name="ID" id="ID" placeholder="087694332" required><br>
+
+        <label for="name">Fullname</label>
+        <input type="name" name="name" id="name" placeholder="Chan Chhaya" required><br>
+
+        <label for="email">Email</label>
+        <input type="email" name="email" id="email" placeholder="example@gmail.com">
+
+        <label for="pw">Password</label>
+        <input type="pw" name="pw" id="pw" pattern="/^(?=.*?[A-Z])(?=.*?[a-z])(?=.*?[0-9])(?=.*?[#?!@$%^&*-]).{8,}$/" 
+        placeholder="password" required><br>
+
+        <label for="Gender">Gender</label><br>
+        <select name="Gender" id="Gender">
+           <option value="male">Male</option>
+           <option value="male">Female</option>
+        </select>
+
+        <legend>Course</legend>
+            <input type="checkbox" value="Web design" id="Web design">
+            <label for="Web design">Web Design</label><br>
+            <input type="checkbox" value="Java Programming"id="Java Programming">
+            <label for="Java Programming">Java Programming</label><br>
+
+        <label for="dob">Date of birth</label>
+        <input type="date" name="dob" id="dob"><br>
+
+        <label for="current address">Current Address</label><br>
+            <textarea name="address" id="current address" rows="10" cols="35"></textarea><br>
+
+        <label for="url">What you want?</label><br>
+        <input type="url" name="url" id="url" placeholder="Search here"
+        pattern="/^(?=.*?[A-Z])(?=.*?[a-z])(?=.*?[0-9])(?=.*?[#?!@$%^&*-]).{8,}$/" size="30" required>
+
+        <!-- button -->
+
+        <input type="button" value="Submit" id="button" name="button"><br>
+
+        <label for="url">Choose a flavor</label>
+        <input type="url" name="url" id="url" size="30" required><br>
+
+        <label for="range">File Progress</label>
+        <input type="range" name="range" id="range"
+        min="0" max="100" step="90"
+        value="90">
+
+        <label for="color">Select your favorite color:</label>
+        <input type="color" value="color" id="color" 
+        name="color">
+
+        <label for="profile"></label>
+        <input type="file" id="profile" name="profile"
+        accept="image/png, image/jpeg, image/jpg">
+        <input type="text">
+    </fieldset>
+
+</body>
+</html>

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container{
+            display: grid;
+            grid-template-columns: repeat(4,1fr);
+            gap: 10px;
+        }
+        .box{
+            border: 1px solid;
+            border-radius: 25p;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+        }
+        /* tusab */
+        @media(min-width:567px){
+            .container{
+                display: grid;
+                grid-template-columns: 1fr 1fr 1fr 1fr;
+            }
+
+        }
+        /* ipad */
+        @media(min-width:768px){
+            .container{
+                display: grid;
+                grid-template-columns: 1fr 1fr 1fr 1fr;
+            }
+
+        }
+        /* laptop or lbos thom */
+        @media(min-width:992px){
+            .container{
+                display: grid;
+                grid-template-columns: 1fr 1fr 1fr 1fr;
+            }
+
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+    <div class="box"><img src="https://i.pinimg.com/736x/d4/fd/ac/d4fdac3e5b4ef3d947525430fd1bcaf3.jpg" alt=""></div>
+    <div class="box"><img src="https://i.pinimg.com/736x/ae/77/35/ae77354a94a27e16155ec84e6eb93d8e.jpg" alt=""></div>
+    <div class="box"><img src="https://i.pinimg.com/736x/9b/12/50/9b125000a2f13118ce4752543da1fd17.jpg" alt=""></div>
+    <div class="box"><img src="https://i.pinimg.com/736x/9c/21/0a/9c210aea49abfe2834b4bc88cd5d4282.jpg" alt=""></div>
+    <div class="box"><img src="https://i.pinimg.com/736x/35/25/65/3525650013fa8dee32cc488d32694f65.jpg" alt=""></div>
+    <div class="box"><img src="https://i.pinimg.com/1200x/36/09/d6/3609d61fdfe978e5af966fbdbbfbcb98.jpg" alt=""></div>
+    <div class="box"><img src="https://i.pinimg.com/736x/de/1a/1b/de1a1be48a8cc3450ce563e67f8e9b4f.jpg" alt=""></div>
+    <div class="box"><img src="https://i.pinimg.com/736x/6b/34/44/6b344448e785c75a3b25d2602b7a553a.jpg" alt=""></div>
+    </div>
+    
+    
+</html>
